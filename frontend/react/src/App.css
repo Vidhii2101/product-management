@@ -1,0 +1,170 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f5fa;
+  color: #25263a;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+.form-card {
+  width: 100%;
+  max-width: 480px;
+  background: white;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+.form-card h1 {
+  margin: 0 0 10px;
+  font-size: 26px;
+}
+
+.form-card p {
+  color: #777;
+  margin-bottom: 28px;
+  font-size: 14px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  margin-bottom: 19px;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #6254d9;
+}
+
+button {
+  padding: 13px;
+  border: none;
+  border-radius: 7px;
+  background: #6254d9;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #5042c4;
+}
+
+.message {
+  margin-top: 18px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.product-list {
+  width: 100%;
+  max-width: 900px;
+  margin-top: 30px;
+  padding: 28px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+}
+
+.product-list h2 {
+  font-size: 21px;
+  margin-bottom: 22px;
+}
+
+.empty {
+  color: #777;
+  text-align: center;
+  padding: 20px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th, td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+th {
+  background: #f7f7fb;
+  color: #666;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  background: #25263a;
+  color: white;
+  padding: 22px 40px;
+  text-align: center;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 23px;
+}
+
+.header p {
+  margin: 7px 0 0;
+  color: #d0d0dc;
+  font-size: 14px;
+}
+
+.page {
+  flex: 1;
+  min-height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 35px 25px;
+}
+
+.footer {
+  background: #25263a;
+  color: #d0d0dc;
+  text-align: center;
+  padding: 17px;
+  font-size: 13px;
+}
+
+.footer p {
+  margin: 0;
+}
